@@ -1,0 +1,6 @@
+<launch>
+<!-- Include another launch file inside this launch file.
+         This allows launch files to be modular and reusable instead
+         of putting all node definitions into one large file. -->
+    <include file="$(find-pkg-share my_robot_bringup)/launch/number_app.launch.py"/>
+</launch>
