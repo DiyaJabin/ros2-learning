@@ -1,0 +1,18 @@
+<launch>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_ROZZ">
+        <param from="$(find-pkg-share robot_news_station_bringup)/config/station_radio.yaml"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_EVAN">
+         <param from="$(find-pkg-share robot_news_station_bringup)/config/station_radio.yaml"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_KEN">
+         <param from="$(find-pkg-share robot_news_station_bringup)/config/station_radio.yaml"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_RYAN">
+         <param from="$(find-pkg-share robot_news_station_bringup)/config/station_radio.yaml"/>
+    </node>
+    <node pkg="my_py_pkg" exec="robot_news_station" name="robot_news_station_HARRY">
+         <param from="$(find-pkg-share robot_news_station_bringup)/config/station_radio.yaml"/>
+    </node>
+    <node pkg="my_py_pkg" exec="smartphone"/>
+</launch>

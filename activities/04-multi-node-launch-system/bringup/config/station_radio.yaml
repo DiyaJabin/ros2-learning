@@ -1,0 +1,20 @@
+/robot_news_station_ROSS:
+  ros__parameters:
+    robot_name: ROSS
+
+/robot_news_station_EVAN:
+  ros__parameters:
+    robot_name: EVAN
+
+/robot_news_station_KEN:
+  ros__parameters:
+    robot_name: KEN
+  
+/robot_news_station_RYAN:
+  ros__parameters:
+    robot_name: RYAN
+
+/robot_news_station_HARRY:
+  ros__parameters:
+    robot_name: HARRY
+
